@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+nav{
+    padding: 1rem;
+    background-color: #58d5eb;
+}
+
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+}
+
+.Logo a{
+    font-size: 2rem;
+    color: rgb(0, 47, 255);
+    text-decoration: none;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li{
+    margin: 0 1rem;
+}
+
+.menu li a{
+    color:blue;
+    text-decoration: none;
+}
+
+.maincontent-con{
+    background:rgb(252, 171, 255);
+}
+
+.maincontent-con{
+    display: flex;
+}
+
+.maincontrnt-info{
+    width: 100%;
+    padding: 2rem;
+}
+
+.maincontrnt-info h3{
+    font-size: 2rem;
+}
+
+.maincontrnt-info p{
+    margin: 1rem 0;
+}
+
+.maincontrnt-info .maincontent-btn{
+    background-color: aquamarine;
+    color: rgb(57, 30, 210);
+    padding: 0.5rem;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.maincontent-img img{
+    width: 50%;
+    padding: 2rem;
+    border-radius: 50px;
+}
+
+.content-con{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 2rem;
+}
+
+.content-item img{
+    width: 100%;
+    height: auto;
+}
+
+.content-item h4{
+    margin-top: 1rem 0;
+}
+
+.content-item p{
+    margin: 1rem 0;
+}
+
+.content-item a{
+    display: inline-block;
+    color: #1d20d1;
+    background-color: rgb(164, 183, 248);
+    padding: 3rem 3rem;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+
+.footer-top{
+    margin-top: 2rem;
+    padding: 3rem;
+    background-color: rgb(105, 231, 147);
+}
+.footer-top-con{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 5rem;
+}
+
+.foooter-top-item-con{
+     display: flex;
+     margin: 1rem 0;
+
+}
+
+.foooter-top-item-con .date{
+    background-color: rgb(217, 255, 0);
+    color: rgb(17, 63, 148);
+    padding: 0.5rem;
+    border-radius: 10px;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.footer-top-item:nth-child(2) h4
+.footer-top-item:nth-child(3) h4 {
+    margin-bottom: 1rem;
+}
+
+.footer-button{
+    background-color: rgb(245, 189, 210);
+    padding: 1rem;
+    text-align: center;
+}
